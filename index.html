@@ -4,7 +4,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Meitei Mayek Transliteration Tool</title>
+  <title>Meitei Mayek Transliteration Tool (Moved to meiteilon.org)</title>
+  <link rel="canonical" href="https://meiteilon.org/tools/transliterate">
+  <noscript>
+    <meta http-equiv="refresh" content="30;url=https://meiteilon.org/tools/transliterate">
+  </noscript>
   <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
   <style>
@@ -15,9 +19,107 @@
       background-color: #f5f5f5;
     }
 
+    .migration-banner {
+      background-color: #1565c0;
+      color: #ffffff;
+      padding: 28px 20px;
+      text-align: center;
+      border-bottom: 5px solid #ffca28;
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+    }
+
+    .migration-banner-inner {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    .migration-badge {
+      display: inline-block;
+      background-color: #ffca28;
+      color: #1a237e;
+      font-weight: bold;
+      font-size: 13px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 4px 12px;
+      border-radius: 3px;
+      margin-bottom: 12px;
+    }
+
+    .migration-banner h2 {
+      font-size: 28px;
+      font-weight: bold;
+      margin: 0 0 10px;
+      line-height: 1.25;
+      color: #ffffff;
+    }
+
+    .migration-banner p {
+      font-size: 16px;
+      line-height: 1.5;
+      margin: 0 0 14px;
+      color: #e3f2fd;
+    }
+
+    .migration-banner a.migration-url {
+      color: #ffffff;
+      font-weight: bold;
+      text-decoration: underline;
+    }
+
+    .migration-cta {
+      display: inline-block;
+      margin: 6px 0 14px;
+      padding: 12px 26px;
+      border-radius: 5px;
+      background-color: #ffffff;
+      color: #1565c0;
+      font-size: 16px;
+      font-weight: bold;
+      text-decoration: none;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+    }
+
+    .migration-cta:hover {
+      background-color: #e3f2fd;
+    }
+
+    .migration-redirect-row {
+      font-size: 14px;
+      color: #e3f2fd;
+      margin: 0;
+    }
+
+    .migration-cancel-btn {
+      display: inline;
+      margin: 0 0 0 10px;
+      padding: 2px 8px;
+      border: 1px solid rgba(255, 255, 255, 0.7);
+      border-radius: 3px;
+      background-color: transparent;
+      color: #ffffff;
+      font-size: 13px;
+      cursor: pointer;
+    }
+
+    .migration-cancel-btn:hover {
+      background-color: rgba(255, 255, 255, 0.15);
+    }
+
+    .migration-cancel-btn:focus {
+      background-color: rgba(255, 255, 255, 0.2);
+      outline: 2px solid #ffffff;
+      outline-offset: 2px;
+    }
+
+    .legacy-content {
+      opacity: 0.6;
+      filter: grayscale(100%) blur(0.5px);
+    }
+
     .container {
       max-width: 800px;
-      margin: 50px auto;
+      margin: 30px auto 50px;
       padding: 30px;
       border-radius: 5px;
       background-color: #fff;
@@ -87,31 +189,90 @@
 </head>
 
 <body>
-  <header class="header">
-    <h1>Meitei Mayek Transliteration Tool</h1>
-  </header>
-  <div class="container">
-    <p class="description">This tool transliterates text from English letters to Meitei Mayek.
-      You can type in Manipuri using English characters, and the output is in <a
-        href="https://en.wikipedia.org/wiki/Meetei_Mayek_(Unicode_block)">unicode Meitei Mayek</a>.</p>
-    <p class="description normal">
-      You can type anything you want in the input box - give it a try! For example, try putting in your name to see how
-      cool it looks in Meitei Mayek!!
-    </p>
-    <label for="inputText">Input Text (type Manipuri using English letters, example as below):</label>
-    <textarea id="inputText" placeholder="Enter text to transliterate">sidi eisu meitei myek eeb heirni bu .</textarea>
-    <div class.output>
-      <label for="outputText">Output Text in Meitei Mayek:</label>
-      <textarea id="outputText" placeholder="Transliterated Text" readonly>ꯁꯤꯗꯤ ꯑꯩꯁꯨ ꯃꯩꯇꯩ ꯃꯌꯦꯛ ꯏꯕ ꯍꯩꯔꯅꯤ ꯕꯨ ꯫</textarea>
-    </div>
-    <div>
-      <p class="description normal">
-        You can find the source code at this <a
-          href="https://github.com/abhisanoujam/meitei_mayek/blob/main/meitei_mayek_transliteration.js">Github
-          project</a>.
+  <section class="migration-banner" role="alert" aria-live="polite">
+    <div class="migration-banner-inner">
+      <span class="migration-badge">Site Migrated</span>
+      <h2>This site has moved to meiteilon.org</h2>
+      <p>
+        The Meitei Mayek Transliteration Tool has been migrated to
+        <a class="migration-url" href="https://meiteilon.org/tools/transliterate">https://meiteilon.org/tools/transliterate</a>.
+        Please update your bookmarks to use the new page for the latest version and improvements.
+      </p>
+      <a class="migration-cta" href="https://meiteilon.org/tools/transliterate">
+        Go to meiteilon.org/tools/transliterate
+      </a>
+      <p class="migration-redirect-row">
+        <span id="redirectStatus">Redirecting automatically in <strong id="redirectCountdown">30</strong> <span id="redirectUnit">seconds</span>...</span>
+        <button type="button" id="cancelRedirectBtn" class="migration-cancel-btn">Cancel redirect</button>
       </p>
     </div>
+  </section>
+
+  <div class="legacy-content">
+    <header class="header">
+      <h1>Meitei Mayek Transliteration Tool</h1>
+    </header>
+    <div class="container">
+      <p class="description">This tool transliterates text from English letters to Meitei Mayek.
+        You can type in Manipuri using English characters, and the output is in <a
+          href="https://en.wikipedia.org/wiki/Meetei_Mayek_(Unicode_block)">unicode Meitei Mayek</a>.</p>
+      <p class="description normal">
+        You can type anything you want in the input box - give it a try! For example, try putting in your name to see how
+        cool it looks in Meitei Mayek!!
+      </p>
+      <label for="inputText">Input Text (type Manipuri using English letters, example as below):</label>
+      <textarea id="inputText" placeholder="Enter text to transliterate">sidi eisu meitei myek eeb heirni bu .</textarea>
+      <div class.output>
+        <label for="outputText">Output Text in Meitei Mayek:</label>
+        <textarea id="outputText" placeholder="Transliterated Text" readonly>ꯁꯤꯗꯤ ꯑꯩꯁꯨ ꯃꯩꯇꯩ ꯃꯌꯦꯛ ꯏꯕ ꯍꯩꯔꯅꯤ ꯕꯨ ꯫</textarea>
+      </div>
+      <div>
+        <p class="description normal">
+          The transliteration library source code has moved to
+          <a href="https://github.com/meiteilon/meitei-mayek">github.com/meiteilon/meitei-mayek</a>.
+        </p>
+      </div>
+    </div>
   </div>
+
+  <script>
+    (function () {
+      const targetUrl = 'https://meiteilon.org/tools/transliterate';
+      let remainingSeconds = 30;
+      const countdownEl = document.getElementById('redirectCountdown');
+      const unitEl = document.getElementById('redirectUnit');
+      const statusEl = document.getElementById('redirectStatus');
+      const cancelBtn = document.getElementById('cancelRedirectBtn');
+
+      const timerId = window.setInterval(function () {
+        remainingSeconds -= 1;
+        if (remainingSeconds <= 0) {
+          window.clearInterval(timerId);
+          if (statusEl) {
+            statusEl.textContent = 'Redirecting to ' + targetUrl + '...';
+          }
+          window.location.href = targetUrl;
+          return;
+        }
+        if (countdownEl) {
+          countdownEl.textContent = String(remainingSeconds);
+        }
+        if (unitEl) {
+          unitEl.textContent = remainingSeconds === 1 ? 'second' : 'seconds';
+        }
+      }, 1000);
+
+      if (cancelBtn) {
+        cancelBtn.addEventListener('click', function () {
+          window.clearInterval(timerId);
+          if (statusEl) {
+            statusEl.textContent = 'Auto-redirect canceled. You can open the new page using the button above.';
+          }
+          cancelBtn.style.display = 'none';
+        });
+      }
+    })();
+  </script>
 
   <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
 

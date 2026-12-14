@@ -1,4 +1,9 @@
 /**
+ * MOVED / DEPRECATED:
+ * This project has moved to https://github.com/meiteilon/meitei-mayek
+ * The web transliteration tool has migrated to https://meiteilon.org/tools/transliterate
+ * Please use the new repository for the latest code, updates, and fixes.
+ *
  * Copyright: All rights reserved by Abhi Sanoujam.
  * 
  * A simple rule based transliterator for Manipuri language (aka Meiteilon, Meiteilol, Meiteiron, Meiteirol) to convert manipuri
